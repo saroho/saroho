@@ -1,0 +1,65 @@
+# Sayed Rokibul Hossain
+
+**Senior Full Stack Developer · Thailand**
+
+Senior Full Stack Developer with 15+ years building end-to-end solutions across .NET, Python, and modern JavaScript ecosystems. Experienced working with teams across Europe, Asia, and the USA to deliver financial, compliance, and telecom products. Combines backend architecture depth with frontend proficiency in React and Next.js. Holds an MSc in Data Science, with applied experience in machine learning.
+
+## Skills
+
+| Area | Technologies |
+| --- | --- |
+| **Backend** | C#, ASP.NET, Python, FastAPI, PHP |
+| **Frontend** | React, Next.js, JavaScript |
+| **Database** | Microsoft SQL Server, PostgreSQL, MySQL |
+| **DevOps & Tools** | Docker, AWS, Git, GitHub Actions, CI/CD |
+| **Data Science** | Machine Learning, Data Analysis, Python |
+
+## Experience
+
+### Orbit Digital Solutions — Senior Software Engineer
+*2025 – Present*
+- Worked on CSRA, a SIM registration and approval portal for Teletalk Bangladesh (BTRC) — FastAPI, PostgreSQL, Alpine.js.
+- Resolved production issues and delivered full-stack features across client-facing applications.
+
+### Orion Informatics — Team Lead, Senior Software Engineer
+*2014 – 2025*
+- Team Lead for a small development team within a large-scale ESS/ERP project serving 16 power utility companies across Bangladesh's Generation, Distribution, and Transmission sectors — conducted daily scrum meetings.
+- Embedded remote engineer for Wolters Kluwer Financial Services, North America — worked on CRAWiz and BBENG for their Risk & Compliance division.
+
+### Apsis Solutions — Software Engineer
+*2011 – 2014*
+- First developer hire — worked on the company's initial product suite and client base.
+- Bankulator — integrated loan, lease, deposit, and account management with 13+ modules (Customer Management, Investment, General Ledger, Treasury, Bangladesh Bank MIS); .NET, SQL Server, jQuery, Crystal Reports.
+
+### SSD-Tech — Application Support Engineer
+*2010 – 2011*
+- Maintained and configured IVR/SMS service flows for a global telecom VAS platform serving blue-chip carriers across Bangladesh, Malaysia, and Bhutan — including DIGI, Celcom, and TashiCell.
+
+### Dapunia — IT Operations Technician
+*2009 – 2010*
+- Resolved VoIP service issues for resellers by communicating with vendors and configuring ATAs for customers.
+- Managed server infrastructure for internet shop and VoIP call shop operations in Bergamo, Italy.
+
+## Selected Projects
+
+- BBE (Browser Based Editing) — CRA Wiz add-on for mortgage and small business submission data entry, scrubbing, and CD qualification; .NET, SQL Server, jQuery, AngularJS.
+- CRA Wiz — market-leading CRA/HMDA tool (~85% market share), used by Bank of America, National City Bank, and the US Federal Reserve; SQL Server, VB6, C++, JavaScript.
+- NuArca Voting — blockchain-based voting platform for AST (now Equiniti) and Bolsa de Santiago, Chile's main stock exchange; Java, Spring Boot, Hyperledger, Angular, SQL Server.
+- G2AME — for G2 Risk Solutions, a merchant risk evaluation aggregating BBB, AtData, Google Places, Semrush and CourtListener data, enhanced with a custom ML model; Spring Boot, PostgreSQL, Python, AWS.
+
+## Education
+
+- MSc in Data Science
+
+## Publications
+
+- "Machine Learning–Driven Classification of Thyroid Disorders: An XGBoost-Based Approach for Improved Diagnostic Accuracy" (2023)
+- "HCNN-LSTM with BERT Embeddings and TomekLinks for Imbalanced News Text Classification" (2023)
+
+## Languages
+
+**English** (Professional Working Proficiency) · **Bangla** (Native)
+
+## Contact
+
+[![Email](https://img.shields.io/badge/Email-saroho%40proton.me-blue)](mailto:saroho@proton.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-sayedrokibul-0077B5)](https://linkedin.com/in/sayedrokibul) [![GitHub](https://img.shields.io/badge/GitHub-saroho-181717)](https://github.com/saroho)
