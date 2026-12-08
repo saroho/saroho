@@ -48,13 +48,6 @@ Senior Full Stack Developer with 15+ years building end-to-end solutions across 
 - Resolved VoIP service issues for resellers by communicating with vendors and configuring ATAs for customers.
 - Managed server infrastructure for internet shop and VoIP call shop operations in Italy.
 
-## Featured Repositories
-
-- [contextkit](https://github.com/saroho/contextkit) — Simple memory system for AI coding workflows
-- [website-agent-using-agentic-rag](https://github.com/saroho/website-agent-using-agentic-rag) — Agentic RAG website assistant
-- [hypothyroidism-prediction-deep-learning](https://github.com/saroho/hypothyroidism-prediction-deep-learning) — Deep learning model for thyroid disorder prediction (research code)
-- [sftp-downloader-using-worker-service](https://github.com/saroho/sftp-downloader-using-worker-service) — .NET Worker Service with EF Core and PostgreSQL
-
 ## Education
 
 - MSc in Data Science
