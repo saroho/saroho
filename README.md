@@ -26,7 +26,7 @@ Senior Full Stack Developer with 15+ years building end-to-end solutions across 
 
 ### Orion Informatics — Team Lead, Senior Software Engineer
 *2014 - 2025*
-- Team Lead for a small development team within a large-scale ESS/ERP project serving 16 power utility companies across Bangladesh's Generation, Distribution, and Transmission sectors — conducted daily scrum meetings, sprint planning.
+- Team Lead for a development team within a large-scale ESS/ERP project serving 16 power utility companies across Bangladesh's Generation, Distribution, and Transmission sectors — coordinated with teams and stakeholders from SRS through production deployment.
 - Embedded remote engineer for Wolters Kluwer Financial Services, North America — worked on CRAWiz and BBENG for their Risk & Compliance division.
 - BBE (Browser Based Editing) — CRA Wiz add-on for mortgage and small business submission data entry, scrubbing, and CD qualification; .NET, SQL Server, jQuery, AngularJS.
 - CRA Wiz — market-leading CRA/HMDA tool (~85% market share), used by Bank of America, National City Bank, and major US federal institutions; SQL Server, VB6, C++, JavaScript.
