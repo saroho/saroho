@@ -18,13 +18,13 @@ Senior Full Stack Developer with 15+ years building end-to-end solutions across 
 
 ### Orbit Digital Solutions — Senior Software Engineer
 *2025 – Present*
-- Worked on CSRA, a SIM registration and approval portal for Teletalk Bangladesh (BTRC) — FastAPI, PostgreSQL, Alpine.js.
+- Worked on CSRA, a SIM registration and approval portal for the national telecom operator of Bangladesh — FastAPI, PostgreSQL, Alpine.js.
 - Resolved production issues and delivered full-stack features across client-facing applications.
 
 ### Orion Informatics — Team Lead, Senior Software Engineer
 *2014 – 2025*
 - Team Lead for a small development team within a large-scale ESS/ERP project serving 16 power utility companies across Bangladesh's Generation, Distribution, and Transmission sectors — conducted daily scrum meetings.
-- Embedded remote engineer for Wolters Kluwer Financial Services, North America — worked on CRAWiz and BBENG for their Risk & Compliance division.
+- Embedded remote engineer for a North American financial-services group — worked on CRAWiz and BBENG for their Risk & Compliance division.
 
 ### Apsis Solutions — Software Engineer
 *2011 – 2014*
@@ -43,9 +43,9 @@ Senior Full Stack Developer with 15+ years building end-to-end solutions across 
 ## Selected Projects
 
 - BBE (Browser Based Editing) — CRA Wiz add-on for mortgage and small business submission data entry, scrubbing, and CD qualification; .NET, SQL Server, jQuery, AngularJS.
-- CRA Wiz — market-leading CRA/HMDA tool (~85% market share), used by Bank of America, National City Bank, and the US Federal Reserve; SQL Server, VB6, C++, JavaScript.
-- NuArca Voting — blockchain-based voting platform for AST (now Equiniti) and Bolsa de Santiago, Chile's main stock exchange; Java, Spring Boot, Hyperledger, Angular, SQL Server.
-- G2AME — for G2 Risk Solutions, a merchant risk evaluation aggregating BBB, AtData, Google Places, Semrush and CourtListener data, enhanced with a custom ML model; Spring Boot, PostgreSQL, Python, AWS.
+- CRA Wiz — market-leading CRA/HMDA tool (~85% market share), used by major US banks and federal institutions; SQL Server, VB6, C++, JavaScript.
+- NuArca Voting — blockchain-based voting platform for a major European share registry and a national stock exchange in Chile; Java, Spring Boot, Hyperledger, Angular, SQL Server.
+- G2AME — for a risk-analytics provider, a merchant risk evaluation aggregating BBB, AtData, Google Places, Semrush and CourtListener data, enhanced with a custom ML model; Spring Boot, PostgreSQL, Python, AWS.
 
 ## Education
 
