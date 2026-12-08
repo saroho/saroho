@@ -44,7 +44,8 @@ Senior Full Stack Developer with 15+ years building end-to-end solutions across 
 
 - BBE (Browser Based Editing) — CRA Wiz add-on for mortgage and small business submission data entry, scrubbing, and CD qualification; .NET, SQL Server, jQuery, AngularJS.
 - CRA Wiz — market-leading CRA/HMDA tool (~85% market share), used by major US banks and federal institutions; SQL Server, VB6, C++, JavaScript.
-- NuArca Voting — blockchain-based voting platform for a major European share registry and a national stock exchange in Chile; Java, Spring Boot, Hyperledger, Angular, SQL Server.
+- NuArca Voting — blockchain-based voting platform for AST (now Equiniti) and Bolsa de Santiago, Chile's main stock exchange; Java, Spring Boot, Hyperledger, Angular, SQL Server.
+- Sontiq (acquired by TransUnion) — merged two identity-protection products (.NET and PHP/MySQL) into a unified platform; .NET Core, PHP, MySQL, React.
 - G2AME — for a risk-analytics provider, a merchant risk evaluation aggregating BBB, AtData, Google Places, Semrush and CourtListener data, enhanced with a custom ML model; Spring Boot, PostgreSQL, Python, AWS.
 
 ## Education
